@@ -9,6 +9,8 @@ Medallas = pd.read_csv("limpiomedallas.csv")
 
 #iniciar la aplicacion
 app = dash.Dash(__name__)
+#variable servidor
+server = app.server   
 app.title="Tablero medallas" 
 
 #crear tablero
